@@ -1,5 +1,10 @@
 # DocsChat — Mini RAG Demo
 
+## Live demo
+
+https://upwork-demo-8-ai-engineer-llm-rag-conversational-dtjmu8jkt.vercel.app
+
+
 A tight Retrieval-Augmented Generation chat over a small, seeded knowledge base — built to prove the end-to-end RAG pattern on Vercel in an afternoon.
 
 ## What this demonstrates
