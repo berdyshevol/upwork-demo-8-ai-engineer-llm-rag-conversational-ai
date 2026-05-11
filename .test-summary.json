@@ -1,0 +1,11 @@
+{
+  "total": 6,
+  "passing": 6,
+  "spec_files": [
+    "tests/answer.spec.ts",
+    "tests/citation.spec.ts",
+    "tests/load.spec.ts",
+    "tests/off-topic.spec.ts",
+    "tests/readme.spec.ts"
+  ]
+}
